@@ -1,0 +1,166 @@
+{
+  "updatedAt": "2026-12-20",
+  "source": "xiaoxiangxueyuan.com",
+  "defaultFxRate": 7.25,
+  "text": [
+    {
+      "id": "deepseek-flash-offpeak",
+      "name": "DeepSeek-V4.1-Flash（闲时）",
+      "currency": "CNY",
+      "inputPerM": 1.0,
+      "cachePerM": 0.02,
+      "outputPerM": 4.0,
+      "color": "#059669",
+      "priceLabel": "输入 ¥1 / 缓存 ¥0.02 / 输出 ¥4（每百万 Token）",
+      "note": "Terminal-Bench 4.1 达 61.1；工作日非峰时及周末全天半价，MIT 开源",
+      "articleSlug": "deepseek-v4-1-flash-1214-ascend-950dt-guide"
+    },
+    {
+      "id": "deepseek-flash-peak",
+      "name": "DeepSeek-V4.1-Flash（峰时）",
+      "currency": "CNY",
+      "inputPerM": 2.0,
+      "cachePerM": 0.04,
+      "outputPerM": 8.0,
+      "color": "#10b981",
+      "priceLabel": "输入 ¥2 / 缓存 ¥0.04 / 输出 ¥8（每百万 Token）",
+      "note": "工作日 9:00–12:00 与 14:00–18:00 峰时价，仅 MiniMax M4 标准版 2/5",
+      "articleSlug": "deepseek-v4-1-flash-1214-ascend-950dt-guide"
+    },
+    {
+      "id": "minimax-m4",
+      "name": "MiniMax M4 标准版（国内）",
+      "currency": "CNY",
+      "inputPerM": 5.0,
+      "cachePerM": 0.3,
+      "outputPerM": 20.0,
+      "color": "#2563eb",
+      "priceLabel": "输入 ¥5 / 缓存 ¥0.30 / 输出 ¥20（每百万 Token）",
+      "note": "Terminal-Bench 4.1 为 56.6；常与 DeepSeek Flash 高低搭配做主脑",
+      "articleSlug": "deepseek-v4-1-flash-1214-ascend-950dt-guide"
+    },
+    {
+      "id": "minimax-m4-hs",
+      "name": "MiniMax M4 Highspeed",
+      "currency": "USD",
+      "inputPerM": 1.6,
+      "cachePerM": 0.1,
+      "outputPerM": 6.2,
+      "color": "#4f46e5",
+      "priceLabel": "输入 $1.60 / 缓存 $0.10 / 输出 $6.20（每百万 Token）",
+      "note": "海外高速档，输出 200+ Token/秒，定价为标准版 2 倍",
+      "articleSlug": "deepseek-v4-1-flash-1214-ascend-950dt-guide"
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "name": "OpenAI GPT-6.3 Astra",
+      "currency": "USD",
+      "inputPerM": 8.0,
+      "cachePerM": 0.4,
+      "outputPerM": 40.0,
+      "cliffTokens": 272000,
+      "cliffInputPerM": 16.0,
+      "color": "#d97706",
+      "priceLabel": "输入 $8 / 缓存 $0.40 / 输出 $40（超 272K 输入翻倍至 $16）",
+      "note": "Terminal-Bench 4.1 67.3%（单任务均 $4.40）；需设 272K 上下文上限",
+      "articleSlug": "gpt-6-3-astra-vs-claude-fable-5-2-cost-guide"
+    },
+    {
+      "id": "claude-fable-5-2",
+      "name": "Claude Fable 5.2",
+      "currency": "USD",
+      "inputPerM": 8.0,
+      "cachePerM": null,
+      "outputPerM": 40.0,
+      "color": "#e61818",
+      "priceLabel": "输入 $8 / 输出 $40（每百万 Token）",
+      "note": "Arena Agent 第 1（1,431 分）；默认深度思考，Terminal-Bench 单任务均 $49.98",
+      "articleSlug": "gpt-6-3-astra-vs-claude-fable-5-2-cost-guide"
+    }
+  ],
+  "video": [
+    {
+      "id": "happywan-480p",
+      "name": "阿里 HappyWan 480P",
+      "currency": "CNY",
+      "perSecond": 0.3,
+      "color": "#059669",
+      "priceLabel": "¥0.30 / 秒（45 秒约 ¥13.5）",
+      "note": "适合前期验分镜、运镜与节奏，价格仅为 1080P 的 1/4",
+      "articleSlug": "seedance-2-6-pricing-vs-happywan-kling-flux-3-1"
+    },
+    {
+      "id": "kling-4-5",
+      "name": "快手可灵 4.5（参考档）",
+      "currency": "CNY",
+      "perSecond": 0.57,
+      "color": "#0284c7",
+      "priceLabel": "约 ¥0.57 / 秒（C 端折算参考）",
+      "note": "适合高性价比常规出片与动作连贯镜头",
+      "articleSlug": "seedance-2-6-pricing-vs-happywan-kling-flux-3-1"
+    },
+    {
+      "id": "happywan-720p",
+      "name": "阿里 HappyWan 720P",
+      "currency": "CNY",
+      "perSecond": 0.6,
+      "color": "#2563eb",
+      "priceLabel": "¥0.60 / 秒（45 秒约 ¥27.0）",
+      "note": "支持最高 45 秒连贯音画与多模态参考",
+      "articleSlug": "seedance-2-6-pricing-vs-happywan-kling-flux-3-1"
+    },
+    {
+      "id": "happywan-1080p",
+      "name": "阿里 HappyWan 1080P",
+      "currency": "CNY",
+      "perSecond": 1.2,
+      "color": "#d97706",
+      "priceLabel": "¥1.20 / 秒（45 秒约 ¥54.0）",
+      "note": "商业成片高清直出；建议先 480P 验分镜，仅终稿切 1080P",
+      "articleSlug": "seedance-2-6-pricing-vs-happywan-kling-flux-3-1"
+    },
+    {
+      "id": "flux-3-1-4k",
+      "name": "FLUX 3.1 Video（半价期 4K）",
+      "currency": "CNY",
+      "perSecond": 1.4,
+      "color": "#7c3aed",
+      "priceLabel": "约 ¥1.40 / 秒（半价期 4K 口径）",
+      "note": "高画质 4K 方案；适合主画面关键镜头",
+      "articleSlug": "seedance-2-6-pricing-vs-happywan-kling-flux-3-1"
+    },
+    {
+      "id": "seedance-2-5-1080p",
+      "name": "Seedance 2.5 1080P（2.6 待挂牌基线）",
+      "currency": "CNY",
+      "perSecond": 3.74,
+      "color": "#e61818",
+      "priceLabel": "约 ¥3.74 / 秒（16:9 1080P 折算）",
+      "note": "2.5 涨价后为 HappyWan 的 3.1 倍；2.6 拆出 Flash 档压试错成本",
+      "articleSlug": "seedance-2-6-pricing-vs-happywan-kling-flux-3-1"
+    }
+  ],
+  "image": [
+    {
+      "id": "hunyuan-image-3-5",
+      "name": "腾讯混元图像 3.5（2K）",
+      "currency": "CNY",
+      "perImageCny": 0.2,
+      "color": "#059669",
+      "priceLabel": "¥0.20 / 张（2K，仅成功输出计费）",
+      "note": "原生透明 PNG、视觉指代“圈哪改哪”与组图一致，试错门槛最低",
+      "articleSlug": "hunyuan-image-3-5-vs-nano-banana-3-cost-guide"
+    },
+    {
+      "id": "nano-banana-3",
+      "name": "Gemini Nano Banana 3（1K）",
+      "currency": "USD",
+      "perImageUsd": 0.0336,
+      "perImageCnyRef": 0.24,
+      "color": "#2563eb",
+      "priceLabel": "约 $0.0336 / 张（按汇率 7.25 约 ¥0.24 / 张）",
+      "note": "支持单次拆 3～6 层光栅图层与分层可编辑 SVG，适合设计精修",
+      "articleSlug": "hunyuan-image-3-5-vs-nano-banana-3-cost-guide"
+    }
+  ]
+}
